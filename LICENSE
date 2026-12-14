@@ -2,12 +2,19 @@ ALL RIGHTS RESERVED — RESERVADOS TODOS LOS DERECHOS
 
 Copyright © 2026 Oswaldo Gómez Aracil (OGA). All rights reserved.
 
-This repository contains the book "Venezuela Petrolera 2027 · Obra de referencia"
-and its English edition "Oil Venezuela 2027 · A Reference Work" (the "Work"), in
-PDF and EPUB format, together with its cover images, texts and the source of the
-download website that presents it. The Work is protected by copyright under the
-law of the Bolivarian Republic of Venezuela, the Berne Convention and other
-applicable international treaties.
+This repository contains the following works by the author (each of them, and
+all of them together, the "Work"):
+
+  - the book "Venezuela Petrolera 2027 · Obra de referencia" and its English
+    edition "Oil Venezuela 2027 · A Reference Work", in PDF and EPUB format;
+  - the guide "Venezuela Económica 2027 · Dinero, petróleo, deuda y escenarios ·
+    Guía de referencia" and its English edition "Venezuela's Economy 2027 ·
+    Money, Petroleum, Debt and Scenarios · Reference Guide", in PDF format;
+
+together with their cover images, texts and the source of the download website
+that presents them. The Work is protected by copyright under the law of the
+Bolivarian Republic of Venezuela, the Berne Convention and other applicable
+international treaties.
 
 No open-source or Creative Commons licence is granted. Publishing the Work in a
 public repository and on a public website does NOT place it in the public domain
@@ -15,12 +22,16 @@ and does NOT grant any right beyond those stated below.
 
 1. WHAT YOU MAY DO
 
-   a) Download one copy of the Work from the official page
-      (https://venezuelapetrolera2027.github.io/) and keep it for
-      your own personal, non-commercial reading and internal reference.
+   a) Download one copy of the Work from its official page
+      (https://venezuelapetrolera2027.github.io/ for the book and
+      https://venezuelapetrolera2027.github.io/venezuela-economica-2027/ for the
+      guide) and keep it for your own personal, non-commercial reading and
+      internal reference.
    b) Share a link to the official page.
    c) Quote brief passages, with express attribution to the source:
       Gómez Aracil, O. (2026). Venezuela Petrolera 2027 · Obra de referencia.
+      Gómez Aracil, O. (2026). Venezuela Económica 2027 · Dinero, petróleo,
+      deuda y escenarios · Guía de referencia.
 
 2. WHAT YOU MAY NOT DO WITHOUT THE AUTHOR'S PRIOR WRITTEN AUTHORISATION
 
@@ -58,10 +69,11 @@ and does NOT grant any right beyond those stated below.
 6. PERMISSION REQUESTS
 
    Requests for any use not allowed above should be addressed to the author,
-   Oswaldo Gómez Aracil, using the contact details in the legal notice
-   ("Aviso legal" / "Legal notice") inside the Work.
+   Oswaldo Gómez Aracil, using the contact details inside the Work: the legal
+   notice ("Aviso legal" / "Legal notice") of the book, or the "About the
+   author" section of the guide.
 
-This licence complements the legal notice included in the Work.
+This licence complements the copyright and legal notices included in the Work.
 
 ------------------------------------------------------------------------------
 
@@ -69,12 +81,19 @@ VERSIÓN EN ESPAÑOL
 
 © 2026 Oswaldo Gómez Aracil (OGA). Reservados todos los derechos de autor.
 
-Este repositorio contiene la obra «Venezuela Petrolera 2027 · Obra de referencia»
-y su edición en inglés «Oil Venezuela 2027 · A Reference Work» (la «Obra»), en
-formato PDF y EPUB, junto con sus portadas, textos y el código del sitio web de
-descarga. La Obra está protegida por la Ley sobre el Derecho de Autor de la
-República Bolivariana de Venezuela, el Convenio de Berna y los demás tratados
-internacionales aplicables.
+Este repositorio contiene las siguientes obras del autor (cada una de ellas, y
+todas en conjunto, la «Obra»):
+
+  - el libro «Venezuela Petrolera 2027 · Obra de referencia» y su edición en
+    inglés «Oil Venezuela 2027 · A Reference Work», en formato PDF y EPUB;
+  - la guía «Venezuela Económica 2027 · Dinero, petróleo, deuda y escenarios ·
+    Guía de referencia» y su edición en inglés «Venezuela's Economy 2027 ·
+    Money, Petroleum, Debt and Scenarios · Reference Guide», en formato PDF;
+
+junto con sus portadas, textos y el código del sitio web de descarga. La Obra
+está protegida por la Ley sobre el Derecho de Autor de la República Bolivariana
+de Venezuela, el Convenio de Berna y los demás tratados internacionales
+aplicables.
 
 No se concede ninguna licencia de código abierto ni Creative Commons. Publicar la
 Obra en un repositorio y un sitio web públicos NO la coloca en el dominio público
@@ -82,12 +101,16 @@ ni concede más derechos que los indicados a continuación.
 
 1. USOS PERMITIDOS
 
-   a) Descargar una copia de la Obra desde la página oficial
-      (https://venezuelapetrolera2027.github.io/) y conservarla
-      para su lectura personal, no comercial, y su consulta interna.
+   a) Descargar una copia de la Obra desde su página oficial
+      (https://venezuelapetrolera2027.github.io/ para el libro y
+      https://venezuelapetrolera2027.github.io/venezuela-economica-2027/ para la
+      guía) y conservarla para su lectura personal, no comercial, y su consulta
+      interna.
    b) Compartir un enlace a la página oficial.
    c) Citar fragmentos breves con mención expresa de la fuente:
       Gómez Aracil, O. (2026). Venezuela Petrolera 2027 · Obra de referencia.
+      Gómez Aracil, O. (2026). Venezuela Económica 2027 · Dinero, petróleo,
+      deuda y escenarios · Guía de referencia.
 
 2. USOS PROHIBIDOS SIN AUTORIZACIÓN PREVIA Y POR ESCRITO DEL AUTOR
 
@@ -129,6 +152,8 @@ ni concede más derechos que los indicados a continuación.
 6. SOLICITUDES DE AUTORIZACIÓN
 
    Cualquier uso no permitido arriba debe solicitarse al autor, Oswaldo Gómez
-   Aracil, a través de los datos de contacto del aviso legal incluido en la Obra.
+   Aracil, a través de los datos de contacto incluidos en la Obra: el aviso legal
+   del libro o la sección «Sobre el autor» de la guía.
 
-Esta licencia complementa el aviso legal incluido en la Obra.
+Esta licencia complementa los avisos de derechos de autor y legales incluidos en
+la Obra.
